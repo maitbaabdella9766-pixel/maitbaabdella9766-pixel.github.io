@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mariem Ait Baabdella | CV Interactif</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">Mariem</div>
+
+        <ul class="nav-links">
+
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#skills">Compétences</a></li>
+            <li><a href="#education">Formation</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+        <button id="darkModeToggle">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <header class="hero">
+
+        <div class="hero-content">
+
+            <img src="images/profile.jpg"
+                alt="Mariem Ait Baabdella"
+                class="profile-img">
+
+            <h1>Mariem Ait Baabdella</h1>
+
+            <h2 class="typing"></h2>
+
+            <div class="socials">
+
+                <a href="https://github.com/maitbaabdella9766-pixel"
+                    target="_blank">
+
+                    <i class="fab fa-github"></i>
+
+                </a>
+
+                <a href="mailto:m.aitbaabdella9766@uca.ac.ma">
+
+                    <i class="fas fa-envelope"></i>
+
+                </a>
+
+            </div>
+
+            <a
+                href="assets/files/cv.pdf"
+                class="cv-btn"
+                download
+            >
+
+                Télécharger CV
+
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- ABOUT -->
+
+    <section id="about" class="section">
+
+        <h2>À propos</h2>
+
+        <p class="about-text">
+
+            Je suis étudiante en Science Informatique passionnée par la logique,
+            la résolution de problèmes et la création de projets numériques.
+            J’ai choisi l’informatique parce que c’est un domaine d’avenir
+            qui offre de nombreuses opportunités d’apprentissage et d’évolution.
+
+            Je m’intéresse particulièrement au développement web,
+            à la programmation et à la cybersécurité.
+
+            Mon objectif est de renforcer mes compétences techniques,
+            de réaliser des projets professionnels et de construire une carrière
+            dans le domaine des technologies informatiques.
+
+        </p>
+
+    </section>
+
+    <!-- SKILLS -->
+
+    <section id="skills" class="section">
+
+        <h2>Compétences</h2>
+
+        <div class="skill">
+
+            <span>HTML</span>
+
+            <div class="progress-bar">
+                <div class="progress html"></div>
+            </div>
+
+        </div>
+
+        <div class="skill">
+
+            <span>CSS</span>
+
+            <div class="progress-bar">
+                <div class="progress css"></div>
+            </div>
+
+        </div>
+
+        <div class="skill">
+
+            <span>JavaScript</span>
+
+            <div class="progress-bar">
+                <div class="progress js"></div>
+            </div>
+
+        </div>
+
+        <div class="skill">
+
+            <span>Python</span>
+
+            <div class="progress-bar">
+                <div class="progress python"></div>
+            </div>
+
+        </div>
+
+        <div class="skill">
+
+            <span>C</span>
+
+            <div class="progress-bar">
+                <div class="progress c"></div>
+            </div>
+
+        </div>
+
+        <div class="skill">
+
+            <span>C++</span>
+
+            <div class="progress-bar">
+                <div class="progress cpp"></div>
+            </div>
+
+        </div>
+
+        <div class="skill">
+
+            <span>MySQL</span>
+
+            <div class="progress-bar">
+                <div class="progress mysql"></div>
+            </div>
+
+        </div>
+
+        <div class="skill">
+
+            <span>Git/GitHub</span>
+
+            <div class="progress-bar">
+                <div class="progress git"></div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- EDUCATION -->
+
+    <section id="education" class="section">
+
+        <h2>Formation</h2>
+
+        <div class="accordion">
+
+            <div class="accordion-item">
+
+                <div class="accordion-title">
+
+                    Licence Sciences Informatiques
+
+                </div>
+
+                <div class="accordion-content">
+
+                    <p>
+
+                        Faculté des Sciences Semlalia Marrakech
+                        <br>
+                        2ème année Licence Sciences Informatiques
+                        <br>
+                        Formation en programmation,
+                        développement web,
+                        algorithmique et bases de données.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects" class="section">
+
+        <h2>Mes Projets</h2>
+
+        <div id="projects-root"></div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact" class="section">
+
+        <h2>Contact</h2>
+
+        <div id="contact-root"></div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 - Mariem Ait Baabdella
+        </p>
+
+    </footer>
+
+    <!-- JQUERY -->
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- REACT -->
+
+    <script crossorigin
+        src="https://unpkg.com/react@18/umd/react.development.js"></script>
+
+    <script crossorigin
+        src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <!-- JS -->
+
+    <script src="script.js"></script>
+
+    <!-- REACT FILES -->
+
+    <script type="text/babel" src="react/ProjectCard.js"></script>
+
+    <script type="text/babel" src="react/ContactForm.js"></script>
+
+    <script type="text/babel" src="react/app.js"></script>
+
+</body>
+
+</html>
